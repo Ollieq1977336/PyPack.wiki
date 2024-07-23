@@ -40,7 +40,7 @@ If you are installing from the local source code (e.g., after cloning the reposi
 
 `    pip install .`
 
-    This command will install PyPack from the current directory, including any local changes you have made. It will also handle dependencies specified in your `setup.py` file.
+This command will install PyPack from the current directory, including any local changes you have made. It will also handle dependencies specified in your `setup.py` file.
 
 ## 3. Verifying the Installation
 
